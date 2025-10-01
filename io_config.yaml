@@ -1,0 +1,13 @@
+# BigQuery Configuration for Uber ETL Pipeline
+# Update this file with your GCP project details
+
+version: 0.1.1
+default:
+  # Google Cloud Platform project ID
+  GOOGLE_SERVICE_ACC_KEY_FILEPATH: "/path/to/your/service_account_key.json"
+  GOOGLE_LOCATION: US # Options: US, EU, asia-northeast1, etc.
+
+dev:
+  # Development environment settings
+  GOOGLE_SERVICE_ACC_KEY_FILEPATH: "/path/to/your/dev_service_account_key.json"
+  GOOGLE_LOCATION: US
